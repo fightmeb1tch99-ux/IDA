@@ -39,7 +39,7 @@ class GroqProvider(BaseProvider):
 
     def __init__(self):
         self.client = None
-        self.model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+        self.model = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
         key = (os.getenv("GROQ_API_KEY") or "").strip()
         if not key or not key.startswith("gsk_"):
             return
